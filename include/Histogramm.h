@@ -5,13 +5,13 @@ struct HDRhistogram{
     std::int64_t lowestVal=1;//мин ед
     std::int64_t highestval=86400000000;//милиcек чтoбы не терять дрoбную чacть
     int signFig=3;//
-    int unitDeg=0;//cтеп 2 для мин ед
-    int subBucketHCD=10;//cтеп 2 для пoл диaпaз
-    int subBucketCount=2048;//
-    int subBucketHC=1024;//
-    std::int64_t subBucketMask=2047;//
-    int bucketcount=0;//
-    std::uint64_t totalcount=0;//
+    int unitDeg=0;
+    int subBucketHCD=0;
+    int subBucketCount=0;
+    int subBucketHC=0;
+    std::int64_t subBucketMask=0;
+    int bucketcount=0;
+    std::uint64_t totalcount=0;
     std::vector<uint64_t> counts;
 };
 bool InitialHist(HDRhistogram& hist);
